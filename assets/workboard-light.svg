@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img"
+     aria-label="Selected work, eight deployed projects: MIOW, UNICHAT, AgapAI, O.I.N.K., ARUGA, S.L.I.D.E., EduCCTV Academy, OddJobs.">
+  <defs>
+    <clipPath id="win"><rect x="0" y="0" width="1000" height="460" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="1000" height="460" fill="#ffffff"/>
+
+    <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#838b99">#</text>
+    <text x="64" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#838b99">PROJECT</text>
+    <text x="240" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#838b99">WHAT IT IS</text>
+    <text x="700" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#838b99">STATUS</text>
+    <text x="972" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#838b99">DEPLOYED</text>
+
+    <rect x="0" y="52" width="1000" height="44" fill="rgba(194,65,12,0.06)"/>
+    <rect x="0" y="52" width="3" height="44" fill="#c2410c"/>
+    <line x1="28" y1="96" x2="972" y2="96" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="79" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#c2410c">01</text>
+    <text x="64" y="79" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">MIOW</text>
+    <text x="240" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">LMS for junior/senior high; courses, assignments</text>
+    <circle cx="700" cy="74" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="78" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">miow-lms.ter-ids.online</text>
+    <line x1="28" y1="140" x2="972" y2="140" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="123" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">02</text>
+    <text x="64" y="123" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">UNICHAT</text>
+    <text x="240" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">random 1-on-1 messaging for university students</text>
+    <circle cx="700" cy="118" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="122" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">unichat.social</text>
+    <line x1="28" y1="184" x2="972" y2="184" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="167" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">03</text>
+    <text x="64" y="167" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">AgapAI</text>
+    <text x="240" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">voice + one-tap SOS, AI triage, live dispatch queue</text>
+    <circle cx="700" cy="162" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="166" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">agapai.joalvergs.tech</text>
+    <line x1="28" y1="228" x2="972" y2="228" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="211" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">04</text>
+    <text x="64" y="211" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">O.I.N.K.</text>
+    <text x="240" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">thermal-infrared pig-ear detection with web app</text>
+    <circle cx="700" cy="206" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="210" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">oink.joalvergs.tech</text>
+    <line x1="28" y1="272" x2="972" y2="272" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="255" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">05</text>
+    <text x="64" y="255" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">ARUGA</text>
+    <text x="240" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">pose-based fall, inactivity and cardiac-distress detection</text>
+    <circle cx="700" cy="250" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="254" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">aruga.joalvergs.tech</text>
+    <line x1="28" y1="316" x2="972" y2="316" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">06</text>
+    <text x="64" y="299" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">S.L.I.D.E.</text>
+    <text x="240" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">landslide-indication dashboard over soil sensors</text>
+    <circle cx="700" cy="294" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="298" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">slide.joalvergs.tech</text>
+    <line x1="28" y1="360" x2="972" y2="360" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">07</text>
+    <text x="64" y="343" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">EduCCTV Academy</text>
+    <text x="240" y="342" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">interactive learning companion for the CCTV trainer</text>
+    <circle cx="700" cy="338" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="342" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="342" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">educctv.joalvergs.tech</text>
+    <line x1="28" y1="404" x2="972" y2="404" stroke="rgba(12,16,23,0.08)"/>
+    <text x="28" y="387" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">08</text>
+    <text x="64" y="387" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">OddJobs</text>
+    <text x="240" y="386" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">hyperlocal student marketplace; Supabase realtime</text>
+    <circle cx="700" cy="382" r="3.2" fill="#1a7f37"/>
+    <text x="712" y="386" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
+    <text x="972" y="386" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">oddjobs.joalvergs.tech</text>
+
+    <line x1="0" y1="404.5" x2="1000" y2="404.5" stroke="#e2e6ee"/>
+    <rect x="0" y="405" width="1000" height="55" fill="#f4f5f8"/>
+
+    <text x="28" y="441" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#1a7f37">● 08/08 live</text>
+    <text x="972" y="441" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#838b99">github.com/Joal0816</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="459" rx="16" fill="none" stroke="#e2e6ee"/>
+</svg>
