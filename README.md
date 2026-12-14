@@ -23,9 +23,6 @@ Computer vision, embedded firmware and the web platforms around them — pose-ba
   <img src="./assets/stats-light.svg" alt="1,816 contributions, 457 commits and 30 pull requests in the last 12 months." width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,ts,py,react,nextjs,postgres,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=c,cpp,ts,py,react,nextjs,postgres,git&theme=light" alt="C, C++, TypeScript, Python, React, Next.js, Postgres, Git" height="44">
-</picture>
+<img height="44" alt="C, C++, TypeScript, Python, React, Next.js, Postgres, Git" src="https://skillicons.dev/icons?i=c,cpp,ts,py,react,nextjs,postgres,git">
 
 <sub>[joalvergs.tech](https://joalvergs.tech) · [josephalan.vergara@g.msuiit.edu.ph](mailto:josephalan.vergara@g.msuiit.edu.ph) · [facebook.com/josephalanvergara](https://www.facebook.com/josephalanvergara)</sub>
