@@ -3,20 +3,16 @@
   <img src="./assets/banner-light.svg" alt="Eight products, all live. BS Computer Applications, MSU-IIT — edge AI, embedded, full-stack, product." width="100%">
 </picture>
 
-Computer vision, embedded firmware and the web platforms around them — pose-based fall detection, emergency dispatch, campus marketplaces. Every project below is deployed; the links go to production, not screenshots.
+Computer vision, embedded firmware, and the web platforms around them.
 
 ### Selected work
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| **ARUGA** | Real-time fall, prolonged-inactivity and cardiac-distress detection from body pose — YOLOv8n-pose / MediaPipe, RTSP cameras, risk zones. Built for elder care. | [aruga.joalvergs.tech](https://aruga.joalvergs.tech) |
-| **AgapAI** | Emergency response command centre: voice and one-tap SOS from citizens, AI triage, live dispatch queue for responders. Next.js · Neon · Gemini. | [agapai.joalvergs.tech](https://agapai.joalvergs.tech) |
-| **OddJobs** | Hyperlocal student workforce marketplace for MSU-IIT — job discovery, applications, Supabase auth/Postgres/Realtime. | [oddjobs.joalvergs.tech](https://oddjobs.joalvergs.tech) |
-| **UNICHAT** | Random 1-on-1 messaging platform for university students. | [unichat.social](https://unichat.social) |
-| **MIOW** | Learning management system for junior and senior high: courses, assignments, announcements, RFID attendance. React · TypeScript · Supabase. | [miow-lms.ter-ids.online](https://miow-lms.ter-ids.online) |
-| **S.L.I.D.E.** | Soil Movement Landslide Indication and Detection — sensor dashboard PWA that flags risky slope conditions. | [slide.joalvergs.tech](https://slide.joalvergs.tech) |
-| **O.I.N.K.** | Thermal-infrared pig-ear detection (TIRPigEar) with its screening web app. | [oink.joalvergs.tech](https://oink.joalvergs.tech) |
-| **EduCCTV Academy** | Interactive learning companion for the Dual CCTV System Trainer. | [educctv.joalvergs.tech](https://educctv.joalvergs.tech) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
+  <img src="./assets/work-light.svg" alt="Selected work, eight deployed projects: ARUGA, AgapAI, OddJobs, UNICHAT, MIOW, S.L.I.D.E., O.I.N.K., EduCCTV Academy." width="100%">
+</picture>
+
+<sub>open → [ARUGA](https://aruga.joalvergs.tech) · [AgapAI](https://agapai.joalvergs.tech) · [OddJobs](https://oddjobs.joalvergs.tech) · [UNICHAT](https://unichat.social) · [MIOW](https://miow-lms.ter-ids.online) · [S.L.I.D.E.](https://slide.joalvergs.tech) · [O.I.N.K.](https://oink.joalvergs.tech) · [EduCCTV](https://educctv.joalvergs.tech)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg">
