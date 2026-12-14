@@ -8,11 +8,11 @@ Computer vision, embedded firmware, and the web platforms around them.
 ### Selected work
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/workboard-dark.svg">
-  <img src="./assets/workboard-light.svg" alt="Selected work, eight deployed projects: MIOW, UNICHAT, AgapAI, O.I.N.K., ARUGA, S.L.I.D.E., EduCCTV Academy, OddJobs." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workboard-v2-dark.svg">
+  <img src="./assets/workboard-v2-light.svg" alt="Selected work, eight deployed projects: MIOW, UNICHAT, AgapAI, O.I.N.K., ARUGA, S.L.I.D.E., EduCCTV Academy, OddJobs." width="100%">
 </picture>
 
-<sub>open → [MIOW](https://miow-lms.ter-ids.online) · [UNICHAT](https://unichat.social) · [AgapAI](https://agapai.joalvergs.tech) · [O.I.N.K.](https://oink.joalvergs.tech) · [ARUGA](https://aruga.joalvergs.tech) · [S.L.I.D.E.](https://slide.joalvergs.tech) · [EduCCTV](https://educctv.joalvergs.tech) · [OddJobs](https://oddjobs.joalvergs.tech)</sub>
+<sub>open → [MIOW](https://miow-lms.ter-ids.online) · [UNICHAT](https://unichat.social) · [AgapAI](https://agapai.joalvergs.tech) · [O.I.N.K.](https://oink.joalvergs.tech) · [ARUGA](https://aruga.joalvergs.tech) · [S.L.I.D.E.](https://slide.akios.site) · [EduCCTV](https://educctv.joalvergs.tech) · [OddJobs](https://oddjobs.joalvergs.tech)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg">

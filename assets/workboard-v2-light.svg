@@ -56,7 +56,7 @@
     <text x="240" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#3c4553">landslide-indication dashboard over soil sensors</text>
     <circle cx="700" cy="294" r="3.2" fill="#1a7f37"/>
     <text x="712" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#1a7f37">LIVE</text>
-    <text x="972" y="298" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">slide.joalvergs.tech</text>
+    <text x="972" y="298" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#0b6579">slide.akios.site</text>
     <line x1="28" y1="360" x2="972" y2="360" stroke="rgba(12,16,23,0.08)"/>
     <text x="28" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#838b99">07</text>
     <text x="64" y="343" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#10151d">EduCCTV Academy</text>
