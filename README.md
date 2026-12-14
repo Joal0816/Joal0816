@@ -19,6 +19,11 @@ Computer vision, embedded firmware and the web platforms around them — pose-ba
 | **EduCCTV Academy** | Interactive learning companion for the Dual CCTV System Trainer. | [educctv.joalvergs.tech](https://educctv.joalvergs.tech) |
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg">
+  <img src="./assets/neofetch-light.svg" alt="Terminal card: Windows 11 on an ASUS ExpertBook B1500CEA, Core i7-1165G7, Iris Xe, 8 GB RAM, PowerShell 5.1, Windows Terminal, VS Code." width="900">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
   <img src="./assets/stats-light.svg" alt="1,816 contributions, 457 commits and 30 pull requests in the last 12 months." width="100%">
 </picture>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img"
+     aria-label="Terminal card: Windows 11 on an ASUS ExpertBook, i7-1165G7, Iris Xe, 8 GB, PowerShell, VS Code.">
+  <defs>
+    <clipPath id="win"><rect x="0" y="0" width="900" height="460" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="900" height="460" fill="#ffffff"/>
+    <rect width="900" height="44" fill="#f4f5f8"/>
+    <line x1="0" y1="44.5" x2="900" y2="44.5" stroke="#e2e6ee"/>
+    <circle cx="26" cy="22" r="5" fill="#ff5f57"/>
+    <circle cx="46" cy="22" r="5" fill="#febc2e"/>
+    <circle cx="66" cy="22" r="5" fill="#28c840"/>
+    <text x="450.0" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="0.6" fill="#5c6573">joseph@expertbook — ~/profile</text>
+    <text x="872" y="27" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#838b99">omp</text>
+
+    <text xml:space="preserve" x="56" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#1a202b" text-anchor="start"><tspan x="56" dy="0">      :-+*####%@@@@@@@@@@@@@@%*=-:</tspan>
+<tspan x="56" dy="10.6">     :=+####%%@@@@@@@@@@@@@@@@@#+-:</tspan>
+<tspan x="56" dy="10.6">    :=+###%@@@@@@@%@@@@@@@@@@@@@%+-:</tspan>
+<tspan x="56" dy="10.6">   :=+##%@@@@@%#*+++*##%%@@@@@@@@%+-.</tspan>
+<tspan x="56" dy="10.6">  .-+###@@@@@*+======+**#%%@@@@@@@%=-.</tspan>
+<tspan x="56" dy="10.6">  :=*###@@@%+=---::--=+**###%%@@@@@#=:</tspan>
+<tspan x="56" dy="10.6"> .-+****#@@+=--:::::-==+**####@@@@@@+-.</tspan>
+<tspan x="56" dy="10.6"> :=*****#@%=-::::.:::-=*##***#@@@@@@#=:</tspan>
+<tspan x="56" dy="10.6">.:=****+*@*=*++-:....=#%%%@%###%@@@@%=:</tspan>
+<tspan x="56" dy="10.6">.-+*++++*@+*=---:. .-++===*#@%#*%@@@#=:.</tspan>
+<tspan x="56" dy="10.6">.-+++++++#=:--+*+:.:#*+-+%@%%%#*#@@@+=:.</tspan>
+<tspan x="56" dy="10.6">:-++++====::===*=:.-%*=::-++*++*#@@%*=:.</tspan>
+<tspan x="56" dy="10.6">:-+++====-::..::...=##=:...-=++#%@@@@*:.</tspan>
+<tspan x="56" dy="10.6">.-======-:...::.. .-*#*:...-+**#%@@@@*:.</tspan>
+<tspan x="56" dy="10.6">.-====---:.   ::...=**@*. .-+*###%%@#:.</tspan>
+<tspan x="56" dy="10.6">.:-==----:.  :- ...-+++*=.:=*####%#*-..</tspan>
+<tspan x="56" dy="10.6"> :------:-:..:. ..:--=+#%-:-*###*=-...</tspan>
+<tspan x="56" dy="10.6"> .:----::::...:+:   .:+%*=:-*##%= ...</tspan>
+<tspan x="56" dy="10.6"> .::-::::.::...:....:+##*=-+*###:</tspan>
+<tspan x="56" dy="10.6">  .:::::....:.  ..::-++**=+####*</tspan>
+<tspan x="56" dy="10.6">   .:::.... .:.    ..:=+*######+</tspan>
+<tspan x="56" dy="10.6">   ..::....   .:...:-=*######%%+</tspan>
+<tspan x="56" dy="10.6">    ......     ::::-+**######%##*</tspan>
+<tspan x="56" dy="10.6">      ....     ......:-+*****#%#-.</tspan>
+<tspan x="56" dy="10.6">               :  ...:-++=-=+*=:..</tspan>
+<tspan x="56" dy="10.6">               .-    .:--..::  ..</tspan>
+<tspan x="56" dy="10.6">                .:.. .::.</tspan>
+<tspan x="56" dy="10.6">                   :=:.</tspan>
+<tspan x="56" dy="10.6">                  .-++-</tspan></text>
+
+    <line x1="316" y1="72" x2="316" y2="416" stroke="#e2e6ee"/>
+
+    <text x="352" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.4" fill="#838b99">SYSTEM</text>
+    <text x="352" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">OS</text><text x="464" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">Windows 11 Home · 26300</text>
+    <text x="352" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Host</text><text x="464" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">ASUS ExpertBook B1500CEA</text>
+    <text x="352" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">CPU</text><text x="464" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">Intel Core i7-1165G7 @ 2.80 GHz</text>
+    <text x="352" y="188" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">GPU</text><text x="464" y="188" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">Intel Iris Xe</text>
+    <text x="352" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Memory</text><text x="464" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">8 GB</text>
+    <text x="352" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Shell</text><text x="464" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">PowerShell 5.1</text>
+    <text x="352" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Terminal</text><text x="464" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">Windows Terminal</text>
+    <text x="352" y="284" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Editor</text><text x="464" y="284" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">VS Code</text>
+    <text x="352" y="308" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Lang</text><text x="464" y="308" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">C · C++ · TypeScript · Python</text>
+    <text x="352" y="332" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Studying</text><text x="464" y="332" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">BS Computer Applications</text>
+    <text x="352" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">Site</text><text x="464" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#39424f">joalvergs.tech</text>
+    <rect x="352" y="394" width="14" height="14" rx="2" fill="#ff8a1e"/><rect x="374" y="394" width="14" height="14" rx="2" fill="#ffd9a0"/><rect x="396" y="394" width="14" height="14" rx="2" fill="#67e8f9"/><rect x="418" y="394" width="14" height="14" rx="2" fill="#2f6f7f"/><rect x="440" y="394" width="14" height="14" rx="2" fill="#e6e9ef"/><rect x="462" y="394" width="14" height="14" rx="2" fill="#8b93a2"/><rect x="484" y="394" width="14" height="14" rx="2" fill="#5a6270"/><rect x="506" y="394" width="14" height="14" rx="2" fill="#1b212c"/>
+
+    <text x="56" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c2410c">joseph@expertbook<tspan fill="#39424f">:~$</tspan> <tspan fill="#1a202b">█</tspan></text>
+    <text x="872" y="430" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#838b99">Iligan City · PH — UTC+8</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="459" rx="16" fill="none" stroke="#e2e6ee"/>
+</svg>
