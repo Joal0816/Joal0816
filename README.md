@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/splash-dark.svg?v=2">
-  <img src="./assets/splash-light.svg?v=2" alt="Joseph Vergara — BS Computer Applications, MSU-IIT. Selected work: ARUGA, AgapAI, OddJobs, UNICHAT, MIOW, S.L.I.D.E., O.I.N.K., EduCCTV." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/splash-dark.svg">
+  <img src="./assets/splash-light.svg" alt="Joseph Vergara — BS Computer Applications, MSU-IIT. Selected work: ARUGA, AgapAI, OddJobs, UNICHAT, MIOW, S.L.I.D.E., O.I.N.K., EduCCTV." width="100%">
 </picture>
 
 I study Computer Applications at MSU-IIT and build systems that have to hold up outside a demo — pose-estimation fall detection, emergency dispatch, a campus marketplace, embedded firmware. Everything below is live.
